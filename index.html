@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alex Rivera - Principal Solutions Architect Portfolio. Specializing in cloud ecosystems and elite engineering.">
+    <title>Alex Rivera | Principal Solutions Architect</title>
+    
+    <!-- Performance Optimization: Preconnect to Font Servers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts with Swap display for performance -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased font-sans">
+
+    <div class="mesh-bg" aria-hidden="true"></div>
+
+    <!-- Minimalist Navigation -->
+    <header class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[92%] max-w-4xl">
+        <nav class="bg-midnight/70 backdrop-blur-2xl border border-white/10 rounded-full px-6 py-4 flex justify-between items-center shadow-[0_8px_32px_rgba(0,0,0,0.4)]">
+            <div class="text-sm font-black tracking-tighter cursor-pointer flex items-center gap-2" onclick="showPage('home')">
+                <span class="bg-accent w-6 h-6 rounded flex items-center justify-center text-[10px] text-white">A</span>
+                ABHIJITH E
+            </div>
+            
+            <div class="hidden md:flex gap-8 text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400">
+                <button onclick="showPage('home')" class="nav-link hover:text-white transition-colors" data-page="home">Home</button>
+                <button onclick="showPage('about')" class="nav-link hover:text-white transition-colors" data-page="about">Bio</button>
+                <button onclick="showPage('skills')" class="nav-link hover:text-white transition-colors" data-page="skills">Tech Stack</button>
+                <button onclick="showPage('portfolio')" class="nav-link hover:text-white transition-colors" data-page="portfolio">Works</button>
+                <button onclick="showPage('experience')" class="nav-link hover:text-white transition-colors" data-page="experience">Career</button>
+            </div>
+
+            <button onclick="showPage('contact')" class="text-[10px] font-black uppercase tracking-widest px-4 py-2 border border-white/10 rounded-full hover:border-accent hover:text-accent transition-all">
+                Contact Me
+            </button>
+
+            <!-- Mobile Menu -->
+            <button class="md:hidden text-white p-2" id="menuBtn" aria-label="Toggle Menu">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>
+            </button>
+        </nav>
+    </header>
+
+    <main class="pt-32 pb-20 px-4 md:px-8">
+        
+        <!-- Page 1: Home -->
+        <section id="home" class="page-section active max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-6 min-h-[65vh]">
+                <div class="lg:col-span-8 bento-card p-8 md:p-20 flex flex-col justify-center">
+                    <div class="flex items-center gap-3 mb-8">
+                        <span class="relative flex h-2 w-2">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                        </span>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Available for 2026 Full Stack Development Opportunities</span>
+                    </div>
+                    <h1 class="text-5xl md:text-8xl font-serif text-white mb-8 leading-[1] tracking-tighter">
+                        Hi, <span class="italic text-reveal">I’m <br></span> ABHIJITH E
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-400 max-w-xl font-light leading-relaxed">
+                        Full Stack Developer specializing in building responsive, user-friendly web applications with expertise in front-end technologies like HTML, CSS, JavaScript, Bootstrap, and back-end development for seamless performance and scalability.
+                    </p>
+                </div>
+                <div class="lg:col-span-4 grid gap-6">
+                    <div class="bento-card p-8 flex flex-col justify-between group cursor-pointer" onclick="showPage('portfolio')">
+                        <div class="text-accent">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </div>
+                        <div>
+                            <h2 class="text-2xl font-serif text-white mb-2">View Portfolio</h2>
+                            <p class="text-[10px] text-slate-500 uppercase tracking-widest">3 Completed Web Projects</p>
+                        </div>
+                    </div>
+                    <div class="bento-card p-8 flex flex-col justify-center items-center gap-6">
+                        <div class="flex -space-x-3">
+                            <!-- SVG Icons for Stack -->
+                            <div class="w-12 h-12 rounded-full bg-slate-900 flex items-center justify-center border-4 border-midnight" title="Cloud Native">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><path d="M17.5 19c.3 0 .5 0 .8-.1A4.7 4.7 0 0 0 22 14.2c0-2.4-1.7-4.4-4-4.6a7 7 0 0 0-13.3-1.6 5 5 0 0 0 .3 10c.3 0 .5 0 .8-.1"></path></svg>
+                            </div>
+                            <div class="w-12 h-12 rounded-full bg-slate-900 flex items-center justify-center border-4 border-midnight" title="Distributed Logic">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                            </div>
+                            <div class="w-12 h-12 rounded-full bg-slate-900 flex items-center justify-center border-4 border-midnight" title="Security Architecture">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                            </div>
+                        </div>
+                        <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-500 text-center">Transforming Ideas into Code</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 2: About -->
+        <section id="about" class="page-section max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-6">
+                <div class="bento-card p-12">
+                    <h2 class="text-xs font-bold tracking-[0.4em] uppercase text-accent mb-12">FULL STACK DEVELOPMENT</h2>
+                    <h3 class="text-5xl font-serif text-white mb-8 leading-tight">Building scalable web applications from idea to deployment.</h3>
+                    <p class="text-slate-400 text-lg font-light leading-relaxed mb-10">
+                       I’m a Full Stack Developer focused on building responsive, scalable, and user-friendly web applications. I work across frontend and backend, ensuring clean code, performance, and real-world usability in every project.</p>
+                    <div class="grid grid-cols-2 gap-8">
+                        <div class="border-t border-white/10 pt-6">
+                            <span class="text-4xl font-serif text-white">3+</span>
+                            <p class="text-[10px] uppercase text-slate-500 tracking-widest mt-2">PROJECTS BUILT</p>
+                        </div>
+                        <div class="border-t border-white/10 pt-6">
+                            <span class="text-4xl font-serif text-white">CONSISTENT</span>
+                            <p class="text-[10px] uppercase text-slate-500 tracking-widest mt-2">LEARNING</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid gap-6">
+                    <div class="bento-card p-8">
+                        <div class="flex items-center gap-3 mb-8">
+                             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                             <h4 class="text-sm font-bold text-white uppercase tracking-widest">EDUCATION & SKILLS</h4>
+                        </div>
+                        <div class="space-y-8">
+                            <div class="flex justify-between items-center group">
+                                <div>
+                                    <p class="text-white font-bold text-sm">Frontend Development</p>
+                                    <p class="text-[10px] text-slate-500 uppercase tracking-widest">HTML, CSS, responsive layouts</p>
+                                </div>
+                                <span class="text-[10px] text-slate-600 font-bold bg-white/5 px-3 py-1 rounded-full">In Progress</span>
+                            </div>
+                            <div class="flex justify-between items-center group">
+                                <div>
+                                    <p class="text-white font-bold text-sm">B.Sc. Mathematics</p>
+                                    <p class="text-[10px] text-slate-500 uppercase tracking-widest">MES Mampad College, Mampad, Nilambur </p>
+                                </div>
+                                <span class="text-[10px] text-slate-600 font-bold bg-white/5 px-3 py-1 rounded-full">2022-25</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bento-card p-10 bg-accent/[0.03]">
+                        <p class="text-white italic font-serif text-2xl leading-relaxed opacity-90">
+                           "Working with ABHIJITH E has been an absolute pleasure, as their dedication, creativity, and strong problem-solving abilities truly set them apart, and they approach every project with professionalism and close attention to detail, ensuring high-quality results while consistently bringing value and excellence whether developing innovative solutions or collaborating within a team"
+                        </p>
+                        <div class="mt-8 flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-slate-800 to-slate-700"><img class="w-10 h-10 rounded-full bg-gradient-to-tr from-slate-800 to-slate-700"src="img/WhatsApp Image 2025-12-23 at 9.41.15 AM.jpeg"></div>
+                            <div>
+                                <p class="text-white font-bold text-xs">Jayakrishnan JS</p>
+                                <p class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Developer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 3: Skills -->
+        <section id="skills" class="page-section max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="md:col-span-2 bento-card p-12">
+                    <h2 class="text-4xl font-serif text-white mb-4">Technical <span class="italic text-accent">DNA</span></h2>
+                    <p class="text-slate-500 text-sm mb-12 max-w-md">Building a strong foundation in modern web development with a focus on clean design, logic, and continuous growth.</p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-5 py-2.5 bg-white/[0.03] border border-white/5 rounded-full text-[10px] font-black uppercase tracking-widest hover:border-accent/50 transition-colors">Building / Developing</span>
+                        <span class="px-5 py-2.5 bg-white/[0.03] border border-white/5 rounded-full text-[10px] font-black uppercase tracking-widest hover:border-accent/50 transition-colors">Crafting / Strengthening</span>
+                        <span class="px-5 py-2.5 bg-white/[0.03] border border-white/5 rounded-full text-[10px] font-black uppercase tracking-widest hover:border-accent/50 transition-colors">Foundation / Early-stage</span>
+                        <span class="px-5 py-2.5 bg-white/[0.03] border border-white/5 rounded-full text-[10px] font-black uppercase tracking-widest hover:border-accent/50 transition-colors">Developer</span>
+                    </div>
+                </div>
+                <div class="bento-card p-8 flex flex-col justify-between group">
+                    <div class="w-14 h-14 rounded-2xl bg-accent/10 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-all duration-500">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold text-sm mb-2">Strong Foundations</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Building well-structured layouts and logical code using HTML, CSS, and Java, with a focus on clarity and maintainability.</p>
+                    </div>
+                </div>
+                <div class="bento-card p-8 flex flex-col justify-between group">
+                    <div class="w-14 h-14 rounded-2xl bg-purple-500/10 flex items-center justify-center text-purple-400 group-hover:bg-purple-500 group-hover:text-white transition-all duration-500">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold text-sm mb-2">Clean & Safe Code</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Writing readable and organized code while following basic best practices for structure, validation, and user safety.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 4: Portfolio -->
+        <section id="portfolio" class="page-section max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-16 px-4 gap-4">
+                <div>
+                    <h2 class="text-6xl font-serif text-white leading-none">My Projects<span class="text-accent">.</span></h2>
+                    <p class="text-slate-500 mt-4 font-light">Built with care, crafted for learning.</p>
+                </div>
+                <p class="text-[10px] font-bold text-slate-500 uppercase tracking-[0.4em]">Project Timeline: 2025</p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-8">
+                <article class="bento-card overflow-hidden group">
+                    <div class="h-80 bg-slate-900/50 flex flex-col items-center justify-center group-hover:scale-[1.02] transition-transform duration-700 relative">
+                        <img 
+                            src="img/onecard.png" 
+                            alt="onecard" 
+                            class="absolute inset-0 w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="z-10 text-white/5">
+                            <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 20V10"></path><path d="M18 20V4"></path><path d="M6 20v-4"></path></svg>
+                        </div>
+                    </div>
+                    <div class="p-10">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-3xl font-serif text-white">One Card</h3>
+                            <span class="text-[10px] font-bold text-accent uppercase bg-accent/10 px-4 py-1.5 rounded-full border border-accent/20">HTML & CSS</span>
+                        </div>
+                        <p class="text-slate-400 text-base font-light leading-relaxed mb-6">A practice project to learn layout and styling with HTML & CSS. Focused on structuring a desktop-first interface.</p>
+                    </div>
+                </article>
+                <article class="bento-card overflow-hidden group">
+                    <div class="h-80 bg-slate-900/50 flex flex-col items-center justify-center group-hover:scale-[1.02] transition-transform duration-700 relative">
+                        <img 
+                            src="img/adidas.png" 
+                            alt="Adidas" 
+                            class="absolute inset-0 w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-purple-500/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="z-10 text-white/5">
+                            <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                        </div>
+                    </div>
+                    <div class="p-10">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-3xl font-serif text-white">Adidas</h3>
+                            <span class="text-[10px] font-bold text-purple-400 uppercase bg-purple-500/10 px-4 py-1.5 rounded-full border border-purple-500/20">HTML & CSS</span>
+                        </div>
+                        <p class="text-slate-400 text-base font-light leading-relaxed mb-6">A practice project to explore page layout and visual hierarchy using HTML & CSS.</p>
+                    </div>
+                </article>
+                <article class="bento-card overflow-hidden group">
+                    <div class="h-80 bg-slate-900/50 flex flex-col items-center justify-center group-hover:scale-[1.02] transition-transform duration-700 relative">
+                        <img 
+                            src="img/royalford.png" 
+                            alt="Royalford" 
+                            class="absolute inset-0 w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="z-10 text-white/5">
+                            <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M12 20V10"></path><path d="M18 20V4"></path><path d="M6 20v-4"></path></svg>
+                        </div>
+                    </div>
+                    <div class="p-10">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-3xl font-serif text-white">Royalford</h3>
+                            <span class="text-[10px] font-bold text-accent uppercase bg-accent/10 px-4 py-1.5 rounded-full border border-accent/20">HTML, CSS & JavaScript</span>
+                        </div>
+                        <p class="text-slate-400 text-base font-light leading-relaxed mb-6">A responsive e-commerce homepage clone showcasing premium serveware products with an intuitive layout.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Page 5: Experience -->
+        <section id="experience" class="page-section max-w-4xl mx-auto">
+            <h2 class="text-xs font-bold tracking-[0.6em] uppercase text-accent mb-20 text-center">EDUCATION & TRAINING</h2>
+            <div class="space-y-16">
+                <div class="relative pl-8 md:pl-0">
+                    <!-- Timeline Line -->
+                    <div class="hidden md:block absolute left-[-40px] top-0 bottom-0 w-px bg-gradient-to-b from-accent to-transparent"></div>
+                    
+                    <div class="bento-card p-10 hover:border-accent/40 transition-all flex flex-col md:flex-row gap-12 items-start relative">
+                        <div class="md:absolute md:left-[-54px] md:top-12 w-7 h-7 bg-midnight border-2 border-accent rounded-full hidden md:flex items-center justify-center">
+                            <div class="w-2 h-2 bg-accent rounded-full"></div>
+                        </div>
+                        
+                        <div class="text-sm font-black text-slate-500 min-w-[140px] tracking-tighter">2025 — PRESENT</div>
+                        <div>
+                            <h4 class="text-2xl font-bold text-white mb-2 decoration-accent/30 underline-offset-8">MERN Stack Developer Trainee</h4>
+                            <p class="text-accent font-bold text-[10px] uppercase mb-6 tracking-[0.2em]">Brototype</p>
+                            <p class="text-slate-400 text-sm leading-relaxed max-w-xl font-light">Undergoing intensive, challenge-based training in Full Stack Development. Building weekly projects and learning to solve problems independently using HTML, CSS, Bootstrap, JavaScript, and React.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bento-card p-10 opacity-70 hover:opacity-100 transition-all flex flex-col md:flex-row gap-12 items-start">
+                    <div class="text-sm font-black text-slate-500 min-w-[140px] tracking-tighter">2022 — 2025</div>
+                    <div>
+                        <h4 class="text-2xl font-bold text-white mb-2">B.Sc. Mathematics</h4>
+                        <p class="text-slate-400 font-bold text-[10px] uppercase mb-6 tracking-[0.2em]">Dr. Ghafoor Memorial MES Mampad College (Autonomous)</p>
+                        <p class="text-slate-400 text-sm leading-relaxed max-w-xl font-light">Affiliated to the University of Calicut. Completed undergraduate studies at this NAAC-accredited institution, building a strong foundation in analytical thinking, logic, and complex problem-solving.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page 6: Contact -->
+        <section id="contact" class="page-section max-w-5xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-7xl font-serif text-white mb-10 leading-tight">Let's<span class="italic text-slate-500"> Collaborate</span></h2>
+                    <p class="text-slate-400 text-xl font-light leading-relaxed mb-12">
+                        Have a project in mind or just want to connect? Feel free to reach out! I’m always open to new opportunities, collaborations, and meaningful conversations. Let’s work together to bring great ideas to life!
+                    </p>
+                    <div class="space-y-8">
+                        <a href="mailto:alex@rivera.io" class="flex items-center gap-6 group">
+                            <div class="w-14 h-14 bento-card flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-all">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"></path><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </div>
+                            <span class="text-white font-bold text-lg border-b border-transparent group-hover:border-accent transition-all">eabhijith333@gmail.com</span>
+                        </a>
+                        <a href="#" class="flex items-center gap-6 group">
+                            <div class="w-14 h-14 bento-card flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-all">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            </div>
+                            <span class="text-white font-bold text-lg border-b border-transparent group-hover:border-accent transition-all">www.linkedin.com/in/abhijith-e-developer</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="bento-card p-10 relative">
+                    <form id="contactForm" class="space-y-8">
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-black text-slate-500 uppercase tracking-widest ml-1">Your Name</label>
+                            <input type="text" id="name" required placeholder="Your Name" class="w-full bg-white/[0.02] border border-white/10 rounded-2xl px-6 py-5 text-white focus:border-accent focus:bg-white/[0.04] focus:outline-none transition-all placeholder:text-slate-700">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-black text-slate-500 uppercase tracking-widest ml-1">Your Email</label>
+                            <input type="email" id="email" required placeholder="Your Email" class="w-full bg-white/[0.02] border border-white/10 rounded-2xl px-6 py-5 text-white focus:border-accent focus:bg-white/[0.04] focus:outline-none transition-all placeholder:text-slate-700">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-[10px] font-black text-slate-500 uppercase tracking-widest ml-1">Project Details</label>
+                            <textarea id="message" rows="4" required placeholder="message..." class="w-full bg-white/[0.02] border border-white/10 rounded-2xl px-6 py-5 text-white focus:border-accent focus:bg-white/[0.04] focus:outline-none transition-all resize-none placeholder:text-slate-700"></textarea>
+                        </div>
+                        <button type="submit" class="w-full btn-premium py-6 rounded-2xl font-black uppercase tracking-[0.2em] text-[10px]">
+                            Send Message
+                        </button>
+                    </form>
+                    <div id="formSuccess" class="hidden text-center py-20 animate-in fade-in zoom-in duration-500">
+                        <div class="w-24 h-24 bg-accent/20 text-accent rounded-full flex items-center justify-center mx-auto mb-10">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </div>
+                        <h4 class="text-3xl font-serif text-white mb-4">Transmission Successful</h4>
+                        <p class="text-slate-500 text-sm max-w-xs mx-auto mb-12">Thank you for reaching out. I will get back to you shortly.</p>
+                        <button onclick="resetForm()" class="text-accent font-black text-[10px] uppercase tracking-widest border-b-2 border-accent/20 hover:border-accent transition-all pb-1">Back to Home</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-20 border-t border-white/5 text-center">
+        <div class="text-[10px] font-black tracking-tighter mb-8 opacity-40">ABHIJITH E</div>
+        <p class="text-slate-600 text-[9px] font-bold uppercase tracking-[0.6em]">© 2025 · Architecture of Clean Code</p>
+    </footer>
+
+    <!-- Logic: Minimized and Performance Oriented -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>

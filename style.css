@@ -1,0 +1,96 @@
+ /* Base Performance Optimizations */
+        * { -webkit-tap-highlight-color: transparent; }
+        
+        body {
+            background-color: #030508;
+            color: #f1f5f9;
+            overflow-x: hidden;
+            font-display: swap;
+        }
+
+        /* Hardware Accelerated Background */
+        .mesh-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: 
+                radial-gradient(circle at 10% 10%, rgba(99, 102, 241, 0.1) 0%, transparent 40%),
+                radial-gradient(circle at 90% 90%, rgba(168, 85, 247, 0.06) 0%, transparent 40%);
+            will-change: transform;
+            pointer-events: none;
+        }
+
+        .page-section {
+            display: none;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+        }
+
+        .page-section.active {
+            display: block;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Glassmorphism Optimization - Use Backdrop Filter sparingly */
+        .bento-card {
+            background: rgba(255, 255, 255, 0.015);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 2rem;
+            transition: transform 0.3s cubic-bezier(0.2, 0, 0.2, 1), border-color 0.3s ease;
+            will-change: transform;
+        }
+
+        .bento-card:hover {
+            border-color: rgba(99, 102, 241, 0.4);
+            transform: translateY(-4px);
+        }
+
+        .nav-link.active {
+            color: #6366f1;
+            position: relative;
+        }
+        
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 4px;
+            background: #6366f1;
+            border-radius: 50%;
+        }
+
+        .btn-premium {
+            background: #fff;
+            color: #030508;
+            transition: all 0.25s ease;
+        }
+
+        .btn-premium:hover {
+            background: #6366f1;
+            color: #fff;
+            box-shadow: 0 0 25px rgba(99, 102, 241, 0.3);
+        }
+
+        .text-reveal {
+            background: linear-gradient(135deg, #fff 30%, #a5b4fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Custom Scrollbar for Desktop */
+        @media (min-width: 768px) {
+            ::-webkit-scrollbar { width: 5px; }
+            ::-webkit-scrollbar-track { background: #030508; }
+            ::-webkit-scrollbar-thumb { background: #2d3748; border-radius: 10px; }
+            ::-webkit-scrollbar-thumb:hover { background: #6366f1; }
+        }
